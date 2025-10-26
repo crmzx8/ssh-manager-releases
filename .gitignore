@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Binary files (if accidentally added)
+ssh-manager
+*.o
+*.a
